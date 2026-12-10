@@ -97,10 +97,12 @@ const alert = down.length > 0 && (newlyDown || now.getTime() - lastAlert > REALE
 
 const lastWrite = previous?.writtenAt ? new Date(previous.writtenAt).getTime() : 0;
 const keepalive = now.getTime() - lastWrite > KEEPALIVE_DAYS * 86_400_000;
+// Un sitio sumado o quitado se ve en ESTADO.md en la corrida siguiente, sin esperar una caída ni la semana.
+const sitesChanged = JSON.stringify(results.map((r) => r.name)) !== JSON.stringify((previous?.results ?? []).map((r) => r.name));
 
 for (const r of results) console.log(`${r.ok ? "OK  " : "MAL "} ${r.name} · ${r.ok ? `${r.status} en ${r.ms} ms` : r.error}`);
 
-if (changed || alert || keepalive || previous === null) {
+if (changed || alert || keepalive || sitesChanged || previous === null) {
   const state = {
     writtenAt: now.toISOString(),
     down,
