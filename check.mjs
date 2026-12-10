@@ -11,6 +11,9 @@ const SITES = [
   { name: "silphy", url: "https://silphy.ssslabs.com.ar/api/salud", expect: (body) => body.includes('"ok":true') },
   { name: "cargo · plataforma", url: "https://cargo.ssslabs.com.ar/api/health", expect: (body) => body.includes('"status":"ok"') },
   { name: "cargo · demo (el panel de una agencia)", url: "https://cargo-demo.ssslabs.com.ar/admin/login" },
+  { name: "alquilo", url: "https://alquilo.ssslabs.com.ar/api/health", expect: (body) => body.includes('"status":"ok"') },
+  // 503 si alguna tarea periódica lleva más de tres intervalos sin terminar bien: así un barrido muerto también avisa.
+  { name: "alquilo · barridos", url: "https://alquilo.ssslabs.com.ar/api/health/deep", expect: (body) => body.includes('"status":"ok"') },
 ];
 
 const TIMEOUT_MS = 20_000;

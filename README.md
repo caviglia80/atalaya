@@ -12,6 +12,8 @@ correo de «workflow failed» a la cuenta dueña del repo.
 | silphy | `https://silphy.ssslabs.com.ar/api/salud` responde 200 con `"ok":true` |
 | cargo · plataforma | `https://cargo.ssslabs.com.ar/api/health` responde 200 con `"status":"ok"` (la app y su base) |
 | cargo · demo | `https://cargo-demo.ssslabs.com.ar/admin/login` responde 200 (el panel de una agencia, que pasa por el Worker de Cloudflare) |
+| alquilo | `https://alquilo.ssslabs.com.ar/api/health` responde 200 con `"status":"ok"` (la app y su base, por el Worker) |
+| alquilo · barridos | `https://alquilo.ssslabs.com.ar/api/health/deep` responde 200 con `"status":"ok"` (la base y cada tarea periódica al día: un barrido parado da 503) |
 
 - **Sin falsas alarmas por un corte de segundos**: si algo falla, se vuelve a probar a los 30 s antes de darlo por caído.
 - **Un correo por caída**: avisa cuando algo se cae y, si sigue caído, cada 6 horas; la vuelta queda en `ESTADO.md`.
