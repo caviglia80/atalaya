@@ -1,5 +1,5 @@
 {
-  "writtenAt": "2026-12-10T20:14:41.183Z",
+  "writtenAt": "2026-12-17T20:16:57.896Z",
   "down": [],
   "alertedAt": null,
   "results": [
@@ -8,7 +8,7 @@
       "url": "https://inmo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 898,
+      "ms": 1079,
       "error": null
     },
     {
@@ -16,7 +16,7 @@
       "url": "https://inmo-demo.ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 671,
+      "ms": 699,
       "error": null
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 733,
+      "ms": 716,
       "error": null
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://silphy.ssslabs.com.ar/api/salud",
       "ok": true,
       "status": 200,
-      "ms": 653,
+      "ms": 716,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://cargo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 834,
+      "ms": 822,
       "error": null
     },
     {
@@ -48,7 +48,7 @@
       "url": "https://cargo-demo.ssslabs.com.ar/admin/login",
       "ok": true,
       "status": 200,
-      "ms": 956,
+      "ms": 1137,
       "error": null
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 875,
+      "ms": 1242,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health/deep",
       "ok": true,
       "status": 200,
-      "ms": 893,
+      "ms": 1172,
       "error": null
     }
   ],
