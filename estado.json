@@ -1,17 +1,17 @@
 {
-  "writtenAt": "2026-12-18T08:09:40.982Z",
+  "writtenAt": "2026-12-18T14:11:45.006Z",
   "down": [
     "alquilo",
     "alquilo · barridos"
   ],
-  "alertedAt": "2026-12-18T08:09:40.982Z",
+  "alertedAt": "2026-12-18T14:11:45.006Z",
   "results": [
     {
       "name": "inmo · plataforma",
       "url": "https://inmo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 820,
+      "ms": 788,
       "error": null
     },
     {
@@ -19,7 +19,7 @@
       "url": "https://inmo-demo.ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 624,
+      "ms": 628,
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "url": "https://ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 509,
+      "ms": 500,
       "error": null
     },
     {
@@ -35,7 +35,7 @@
       "url": "https://silphy.ssslabs.com.ar/api/salud",
       "ok": true,
       "status": 200,
-      "ms": 498,
+      "ms": 370,
       "error": null
     },
     {
@@ -43,7 +43,7 @@
       "url": "https://cargo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 584,
+      "ms": 986,
       "error": null
     },
     {
@@ -51,7 +51,7 @@
       "url": "https://cargo-demo.ssslabs.com.ar/admin/login",
       "ok": true,
       "status": 200,
-      "ms": 608,
+      "ms": 645,
       "error": null
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health",
       "ok": false,
       "status": 404,
-      "ms": 217,
+      "ms": 241,
       "error": "respondió 404 sin el estado esperado"
     },
     {
@@ -67,7 +67,7 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health/deep",
       "ok": false,
       "status": 404,
-      "ms": 237,
+      "ms": 262,
       "error": "respondió 404 sin el estado esperado"
     }
   ],
