@@ -1,12 +1,6 @@
 {
-  "writtenAt": "2026-12-18T02:06:19.926Z",
+  "writtenAt": "2026-12-18T03:10:36.315Z",
   "down": [
-    "inmo · plataforma",
-    "inmo · demo (pasa por el Worker)",
-    "ssslabs",
-    "silphy",
-    "cargo · plataforma",
-    "cargo · demo (el panel de una agencia)",
     "alquilo",
     "alquilo · barridos"
   ],
@@ -15,57 +9,57 @@
     {
       "name": "inmo · plataforma",
       "url": "https://inmo.ssslabs.com.ar/api/health",
-      "ok": false,
-      "status": 404,
-      "ms": 213,
-      "error": "respondió 404 sin el estado esperado"
+      "ok": true,
+      "status": 200,
+      "ms": 1213,
+      "error": null
     },
     {
       "name": "inmo · demo (pasa por el Worker)",
       "url": "https://inmo-demo.ssslabs.com.ar/",
-      "ok": false,
-      "status": 404,
-      "ms": 345,
-      "error": "respondió 404"
+      "ok": true,
+      "status": 200,
+      "ms": 975,
+      "error": null
     },
     {
       "name": "ssslabs",
       "url": "https://ssslabs.com.ar/",
-      "ok": false,
-      "status": 404,
-      "ms": 222,
-      "error": "respondió 404"
+      "ok": true,
+      "status": 200,
+      "ms": 778,
+      "error": null
     },
     {
       "name": "silphy",
       "url": "https://silphy.ssslabs.com.ar/api/salud",
-      "ok": false,
-      "status": 404,
-      "ms": 218,
-      "error": "respondió 404 sin el estado esperado"
+      "ok": true,
+      "status": 200,
+      "ms": 413,
+      "error": null
     },
     {
       "name": "cargo · plataforma",
       "url": "https://cargo.ssslabs.com.ar/api/health",
-      "ok": false,
-      "status": 404,
-      "ms": 186,
-      "error": "respondió 404 sin el estado esperado"
+      "ok": true,
+      "status": 200,
+      "ms": 530,
+      "error": null
     },
     {
       "name": "cargo · demo (el panel de una agencia)",
       "url": "https://cargo-demo.ssslabs.com.ar/admin/login",
-      "ok": false,
-      "status": 404,
-      "ms": 204,
-      "error": "respondió 404"
+      "ok": true,
+      "status": 200,
+      "ms": 806,
+      "error": null
     },
     {
       "name": "alquilo",
       "url": "https://alquilo.ssslabs.com.ar/api/health",
       "ok": false,
       "status": 404,
-      "ms": 340,
+      "ms": 216,
       "error": "respondió 404 sin el estado esperado"
     },
     {
@@ -73,11 +67,35 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health/deep",
       "ok": false,
       "status": 404,
-      "ms": 175,
+      "ms": 219,
       "error": "respondió 404 sin el estado esperado"
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-18T03:10:36.315Z",
+      "text": "🟢 cargo · demo (el panel de una agencia) volvió"
+    },
+    {
+      "at": "2026-12-18T03:10:36.315Z",
+      "text": "🟢 cargo · plataforma volvió"
+    },
+    {
+      "at": "2026-12-18T03:10:36.315Z",
+      "text": "🟢 silphy volvió"
+    },
+    {
+      "at": "2026-12-18T03:10:36.315Z",
+      "text": "🟢 ssslabs volvió"
+    },
+    {
+      "at": "2026-12-18T03:10:36.315Z",
+      "text": "🟢 inmo · demo (pasa por el Worker) volvió"
+    },
+    {
+      "at": "2026-12-18T03:10:36.315Z",
+      "text": "🟢 inmo · plataforma volvió"
+    },
     {
       "at": "2026-12-18T02:06:19.926Z",
       "text": "🔴 alquilo · barridos dejó de responder"
