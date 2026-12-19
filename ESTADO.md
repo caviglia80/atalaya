@@ -1,17 +1,17 @@
 # Estado
 
-Última vez que cambió algo o que se confirmó que todo sigue igual: **2026-12-18T20:17:40.325Z** (UTC). Cada corrida, cada
+Última vez que cambió algo o que se confirmó que todo sigue igual: **2026-12-19T02:22:46.102Z** (UTC). Cada corrida, cada
 5 minutos, se ve en la pestaña *Actions* del repo; este archivo se reescribe cuando algo cambia y, si no, una vez por
 semana.
 
 | Sitio | Dirección | Respuesta |
 |---|---|---|
-| 🟢 inmo · plataforma | https://inmo.ssslabs.com.ar/api/health | 791 ms |
-| 🟢 inmo · demo (pasa por el Worker) | https://inmo-demo.ssslabs.com.ar/ | 799 ms |
-| 🟢 ssslabs | https://ssslabs.com.ar/ | 721 ms |
-| 🟢 silphy | https://silphy.ssslabs.com.ar/api/salud | 569 ms |
-| 🟢 cargo · plataforma | https://cargo.ssslabs.com.ar/api/health | 841 ms |
-| 🟢 cargo · demo (el panel de una agencia) | https://cargo-demo.ssslabs.com.ar/admin/login | 897 ms |
+| 🟢 inmo · plataforma | https://inmo.ssslabs.com.ar/api/health | 876 ms |
+| 🟢 inmo · demo (pasa por el Worker) | https://inmo-demo.ssslabs.com.ar/ | 606 ms |
+| 🟢 ssslabs | https://ssslabs.com.ar/ | 527 ms |
+| 🟢 silphy | https://silphy.ssslabs.com.ar/api/salud | 433 ms |
+| 🟢 cargo · plataforma | https://cargo.ssslabs.com.ar/api/health | 794 ms |
+| 🟢 cargo · demo (el panel de una agencia) | https://cargo-demo.ssslabs.com.ar/admin/login | 754 ms |
 | 🔴 alquilo | https://alquilo.ssslabs.com.ar/api/health | respondió 404 sin el estado esperado |
 | 🔴 alquilo · barridos | https://alquilo.ssslabs.com.ar/api/health/deep | respondió 404 sin el estado esperado |
 
