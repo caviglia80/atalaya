@@ -1,22 +1,24 @@
 # Estado
 
-Última vez que cambió algo o que se confirmó que todo sigue igual: **2026-12-19T08:26:38.984Z** (UTC). Cada corrida, cada
+Última vez que cambió algo o que se confirmó que todo sigue igual: **2026-12-19T14:21:29.373Z** (UTC). Cada corrida, cada
 5 minutos, se ve en la pestaña *Actions* del repo; este archivo se reescribe cuando algo cambia y, si no, una vez por
 semana.
 
 | Sitio | Dirección | Respuesta |
 |---|---|---|
-| 🟢 inmo · plataforma | https://inmo.ssslabs.com.ar/api/health | 783 ms |
-| 🟢 inmo · demo (pasa por el Worker) | https://inmo-demo.ssslabs.com.ar/ | 620 ms |
-| 🟢 ssslabs | https://ssslabs.com.ar/ | 540 ms |
-| 🟢 silphy | https://silphy.ssslabs.com.ar/api/salud | 462 ms |
-| 🟢 cargo · plataforma | https://cargo.ssslabs.com.ar/api/health | 523 ms |
-| 🟢 cargo · demo (el panel de una agencia) | https://cargo-demo.ssslabs.com.ar/admin/login | 584 ms |
-| 🔴 alquilo | https://alquilo.ssslabs.com.ar/api/health | respondió 404 sin el estado esperado |
-| 🔴 alquilo · barridos | https://alquilo.ssslabs.com.ar/api/health/deep | respondió 404 sin el estado esperado |
+| 🟢 inmo · plataforma | https://inmo.ssslabs.com.ar/api/health | 902 ms |
+| 🟢 inmo · demo (pasa por el Worker) | https://inmo-demo.ssslabs.com.ar/ | 569 ms |
+| 🟢 ssslabs | https://ssslabs.com.ar/ | 476 ms |
+| 🟢 silphy | https://silphy.ssslabs.com.ar/api/salud | 531 ms |
+| 🟢 cargo · plataforma | https://cargo.ssslabs.com.ar/api/health | 707 ms |
+| 🟢 cargo · demo (el panel de una agencia) | https://cargo-demo.ssslabs.com.ar/admin/login | 932 ms |
+| 🟢 alquilo | https://alquilo.ssslabs.com.ar/api/health | 1141 ms |
+| 🟢 alquilo · barridos | https://alquilo.ssslabs.com.ar/api/health/deep | 1138 ms |
 
 ## Caídas y vueltas (las 20 más recientes)
 
+- 2026-12-19T14:21:29.373Z · 🟢 alquilo · barridos volvió
+- 2026-12-19T14:21:29.373Z · 🟢 alquilo volvió
 - 2026-12-18T03:10:36.315Z · 🟢 cargo · demo (el panel de una agencia) volvió
 - 2026-12-18T03:10:36.315Z · 🟢 cargo · plataforma volvió
 - 2026-12-18T03:10:36.315Z · 🟢 silphy volvió
@@ -35,5 +37,3 @@ semana.
 - 2026-12-03T04:19:04.137Z · 🔴 silphy dejó de responder
 - 2026-11-25T04:43:57.590Z · 🟢 ssslabs volvió
 - 2026-11-25T04:37:43.507Z · 🔴 ssslabs dejó de responder
-- 2026-11-18T19:30:24.893Z · 🟢 inmo · plataforma volvió
-- 2026-11-18T19:24:18.265Z · 🔴 inmo · plataforma dejó de responder
