@@ -1,22 +1,24 @@
 {
-  "writtenAt": "2026-12-19T14:21:29.373Z",
-  "down": [],
-  "alertedAt": null,
+  "writtenAt": "2026-12-22T17:02:22.945Z",
+  "down": [
+    "inmo · plataforma"
+  ],
+  "alertedAt": "2026-12-22T17:02:22.945Z",
   "results": [
     {
       "name": "inmo · plataforma",
       "url": "https://inmo.ssslabs.com.ar/api/health",
-      "ok": true,
-      "status": 200,
-      "ms": 902,
-      "error": null
+      "ok": false,
+      "status": null,
+      "ms": 20001,
+      "error": "The operation was aborted due to timeout"
     },
     {
       "name": "inmo · demo (pasa por el Worker)",
       "url": "https://inmo-demo.ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 569,
+      "ms": 7996,
       "error": null
     },
     {
@@ -24,7 +26,7 @@
       "url": "https://ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 476,
+      "ms": 8848,
       "error": null
     },
     {
@@ -32,7 +34,7 @@
       "url": "https://silphy.ssslabs.com.ar/api/salud",
       "ok": true,
       "status": 200,
-      "ms": 531,
+      "ms": 527,
       "error": null
     },
     {
@@ -40,7 +42,7 @@
       "url": "https://cargo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 707,
+      "ms": 7645,
       "error": null
     },
     {
@@ -48,7 +50,7 @@
       "url": "https://cargo-demo.ssslabs.com.ar/admin/login",
       "ok": true,
       "status": 200,
-      "ms": 932,
+      "ms": 8713,
       "error": null
     },
     {
@@ -56,7 +58,7 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 1141,
+      "ms": 10098,
       "error": null
     },
     {
@@ -64,11 +66,15 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health/deep",
       "ok": true,
       "status": 200,
-      "ms": 1138,
+      "ms": 5344,
       "error": null
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-22T17:02:22.945Z",
+      "text": "🔴 inmo · plataforma dejó de responder"
+    },
     {
       "at": "2026-12-19T14:21:29.373Z",
       "text": "🟢 alquilo · barridos volvió"
