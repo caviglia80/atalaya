@@ -1,22 +1,24 @@
 {
-  "writtenAt": "2026-12-22T17:11:15.950Z",
-  "down": [],
-  "alertedAt": null,
+  "writtenAt": "2026-12-24T10:43:24.073Z",
+  "down": [
+    "inmo · plataforma"
+  ],
+  "alertedAt": "2026-12-24T10:43:24.073Z",
   "results": [
     {
       "name": "inmo · plataforma",
       "url": "https://inmo.ssslabs.com.ar/api/health",
-      "ok": true,
-      "status": 200,
-      "ms": 893,
-      "error": null
+      "ok": false,
+      "status": 530,
+      "ms": 54,
+      "error": "respondió 530 sin el estado esperado"
     },
     {
       "name": "inmo · demo (pasa por el Worker)",
       "url": "https://inmo-demo.ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 714,
+      "ms": 587,
       "error": null
     },
     {
@@ -24,7 +26,7 @@
       "url": "https://ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 887,
+      "ms": 203,
       "error": null
     },
     {
@@ -32,7 +34,7 @@
       "url": "https://silphy.ssslabs.com.ar/api/salud",
       "ok": true,
       "status": 200,
-      "ms": 425,
+      "ms": 395,
       "error": null
     },
     {
@@ -40,7 +42,7 @@
       "url": "https://cargo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 924,
+      "ms": 599,
       "error": null
     },
     {
@@ -48,7 +50,7 @@
       "url": "https://cargo-demo.ssslabs.com.ar/admin/login",
       "ok": true,
       "status": 200,
-      "ms": 794,
+      "ms": 635,
       "error": null
     },
     {
@@ -56,7 +58,7 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 817,
+      "ms": 712,
       "error": null
     },
     {
@@ -64,11 +66,15 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health/deep",
       "ok": true,
       "status": 200,
-      "ms": 1093,
+      "ms": 742,
       "error": null
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-24T10:43:24.073Z",
+      "text": "🔴 inmo · plataforma dejó de responder"
+    },
     {
       "at": "2026-12-22T17:11:15.950Z",
       "text": "🟢 inmo · plataforma volvió"
