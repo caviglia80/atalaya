@@ -1,14 +1,16 @@
 {
-  "writtenAt": "2026-12-31T19:14:52.545Z",
-  "down": [],
-  "alertedAt": null,
+  "writtenAt": "2026-12-31T21:59:06.641Z",
+  "down": [
+    "alquilo · barridos"
+  ],
+  "alertedAt": "2026-12-31T21:59:06.641Z",
   "results": [
     {
       "name": "inmo · plataforma",
       "url": "https://inmo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 740,
+      "ms": 550,
       "error": null
     },
     {
@@ -16,7 +18,7 @@
       "url": "https://inmo-demo.ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 608,
+      "ms": 924,
       "error": null
     },
     {
@@ -24,7 +26,7 @@
       "url": "https://ssslabs.com.ar/",
       "ok": true,
       "status": 200,
-      "ms": 450,
+      "ms": 824,
       "error": null
     },
     {
@@ -32,7 +34,7 @@
       "url": "https://silphy.ssslabs.com.ar/api/salud",
       "ok": true,
       "status": 200,
-      "ms": 357,
+      "ms": 424,
       "error": null
     },
     {
@@ -40,7 +42,7 @@
       "url": "https://cargo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 425,
+      "ms": 667,
       "error": null
     },
     {
@@ -48,7 +50,7 @@
       "url": "https://cargo-demo.ssslabs.com.ar/admin/login",
       "ok": true,
       "status": 200,
-      "ms": 555,
+      "ms": 1666,
       "error": null
     },
     {
@@ -56,27 +58,31 @@
       "url": "https://alquilo.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 1158,
+      "ms": 1532,
       "error": null
     },
     {
       "name": "alquilo · barridos",
       "url": "https://alquilo.ssslabs.com.ar/api/health/deep",
-      "ok": true,
-      "status": 200,
-      "ms": 1160,
-      "error": null
+      "ok": false,
+      "status": 503,
+      "ms": 186,
+      "error": "respondió 503 sin el estado esperado"
     },
     {
       "name": "aura",
       "url": "https://aura.ssslabs.com.ar/api/health",
       "ok": true,
       "status": 200,
-      "ms": 547,
+      "ms": 735,
       "error": null
     }
   ],
   "incidents": [
+    {
+      "at": "2026-12-31T21:59:06.641Z",
+      "text": "🔴 alquilo · barridos dejó de responder"
+    },
     {
       "at": "2026-12-24T10:50:25.810Z",
       "text": "🟢 inmo · plataforma volvió"
